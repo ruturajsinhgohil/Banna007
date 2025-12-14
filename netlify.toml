@@ -1,0 +1,4 @@
+[build]
+  # No build command needed for static HTML - using echo to override UI setting
+  command = "echo 'Static site - no build required'"
+  publish = "."
